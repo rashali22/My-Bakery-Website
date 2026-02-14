@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Precious Bakery</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h1>Precious Bakery</h1>
+    
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gifts">Gifts</a></li>
+        <li><a href="#order">Order</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    
+</nav>
+
+<!-- Hero -->
+<section id="home" class="hero">
+    <h2>Where Every Bite Feels Special</h2>
+    <p>Cakes, Cookies and Gifts</p>
+    <button onclick="scrollToOrder()">Order Now</button>
+</section>
+
+<!-- About Us -->
+<section id="about" class="about">
+    <div class="about-container">
+        <h2>About Precious Bakery</h2>
+
+        <p class="about-text">
+            Precious Bakery was created with a passion for crafting desserts that
+            feel as special as the moments they celebrate. Every cake and cookie
+            is freshly prepared using quality ingredients and thoughtful recipes.
+        </p>
+
+        <p class="about-text">
+            Along with our bakery delights, our gift shop offers elegant hampers,
+            chocolate boxes, bouquets, and keepsakes designed to add warmth and
+            meaning to every occasion.
+        </p>
+
+        <p class="about-highlight">
+            At Precious Bakery, we believe that sweetness is not just tasted —
+            it is experienced.
+        </p>
+    </div>
+</section>
+
+
+<!-- Menu -->
+<section id="menu" class="menu">
+    <h2>Our Menu</h2>
+
+    <div class="menu-box">
+        <h3>Cakes</h3>
+        <ul>
+            <li>Chocolate Truffle Cake <span>₹450</span></li>
+            <li>Red Velvet Cake <span>₹550</span></li>
+            <li>Black Forest Cake <span>₹500</span></li>
+            <li>Vanilla Cream Cake <span>₹400</span></li>
+        </ul>
+
+        <h3>Cookies</h3>
+        <ul>
+            <li>Butter Cookies <span>₹200</span></li>
+            <li>Chocolate Chip Cookies <span>₹250</span></li>
+            <li>Oatmeal Cookies <span>₹220</span></li>
+        </ul>
+    </div>
+</section>
+
+<!-- Gifts -->
+<section id="gifts" class="gifts">
+    <h2>Gift Shop</h2>
+
+    <div class="gift-cards">
+        <div class="gift-card">
+            <img src="imagess/Lily & dahlia bouquet🌸.jpg" alt="Bouquets">
+            <h3>Lily Bouquet</h3>
+            <p>An elegant lily bouquet, perfect for gifting.</p>
+            <span>₹300</span>
+        </div>
+         <div class="gift-card">
+            <img src="./imagess/teddy image.jpg" alt="Soft toy">
+            <h3>Teddy Bear</h3>
+            <p>A soft and adorable teddy bear, designed to bring warmth and joy.</p>
+            <span>₹250</span>
+        </div>
+         <div class="gift-card">
+            <img src="./imagess/cookie hamper.jpg" alt="Cookie Hamper">
+            <h3> Special Cookie Hamper</h3>
+            <p>A premium assortment of chocochip and cookies</p>
+            <span>₹899</span>
+        </div>
+        <div class="gift-card">
+            <img src="./imagess/scented candle.jpg" alt="Scented Candle">
+            <h3>Scented Candles</h3>
+            <p> Delicately scented candles crafted to create a calm and soothing ambience.</p>
+            <span>₹599</span>
+        </div>
+    </div>
+</section>
+
+<!-- Place Order -->
+<section id="order" class="order">
+    <h2>Place Your Order</h2>
+
+    <form id="orderForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email Address" required>
+
+      <select required>
+    <option value="">Select Item</option>
+
+    <optgroup label="Cakes">
+        <option>Chocolate Truffle Cake</option>
+        <option>Red Velvet Cake</option>
+        <option>Black Forest Cake</option>
+        <option>Vanilla Cream Cake</option>
+    </optgroup>
+
+    <optgroup label="Cookies">
+        <option>Butter Cookies</option>
+        <option>Chocolate Chip Cookies</option>
+        <option>Oatmeal Cookies</option>
+    </optgroup>
+
+    <optgroup label="Gifts">
+        <option>Special Cookie Hamper</option>
+        <option>Lily Bouquet</option>
+        <option>Teddy Bear</option>
+        <option>Scented Candles</option>
+    </optgroup>
+</select>
+
+        <textarea placeholder="Delivery Address" required></textarea>
+
+        <button type="submit">Place Order</button>
+    </form>
+
+
+
+    <!-- Success Message -->
+    <div id="orderMessage" class="order-message">
+        Thank you, your order has been received.
+    </div>
+</section>
+
+
+
+<!-- Contact -->
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: preciousbakery@gmail.com</p>
+    <p>Phone: +91 99999 88888</p>
+    <p>Location: Dehradun, India</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Precious Bakery. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

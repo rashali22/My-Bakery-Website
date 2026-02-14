@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fff0f5;
+    color: #5a2a41;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 50px;
+    background: #ff69b4;
+    position: sticky;
+    top: 0;
+}
+
+nav h1 {
+    font-family: 'Playfair Display', serif;
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+/* Hero */
+.hero {
+    height: 85vh;
+    background-image: url("./imagess/background\ image1.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    animation: fadeIn 2s;
+
+}
+
+.hero button {
+    margin: 20px auto;
+    padding: 12px 30px;
+    background: #ff1493;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    font-size: 16px;
+}
+/* About Section */
+.about {
+    padding: 100px 20px;
+    background: linear-gradient(to bottom, #fff0f5, #ffe4ec);
+}
+
+.about-container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 50px 40px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(255, 105, 180, 0.25);
+}
+
+.about-container h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #ff1493;
+    margin-bottom: 30px;
+}
+
+.about-text {
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+    color: #5a2a41;
+}
+
+.about-highlight {
+    margin-top: 30px;
+    font-size: 17px;
+    font-style: italic;
+    color: #ff1493;
+}
+
+/* Menu */
+.menu {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.menu-box {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.menu-box h3 {
+    margin-top: 30px;
+    color: #ff1493;
+    font-family: 'Playfair Display', serif;
+    
+}
+
+.menu-box li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px dashed pink;
+    color:darkmagenta;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+} 
+
+.menu h3{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+/* Gifts */
+.gifts {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.gift-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.gift-card {
+    width: 230px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.gift-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.gift-card span {
+    color: #ff1493;
+    font-weight: 500;
+}
+.gifts h2 {
+    margin-bottom: 40px;
+}
+
+
+/* Order */
+.order {
+    background: #ffe4ec;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, select, textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid pink;
+    font-family: 'Poppins', sans-serif;
+}
+
+form button {
+    background: linear-gradient(135deg, #ff69b4, #ff1493);
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(255, 20, 147, 0.3);
+}
+/* Order success message */
+.order-message {
+    margin-top: 20px;
+    padding: 15px;
+    background: #ffe4ec;
+    color: #ff1493;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 500;
+    display: none;
+}
+
+
+/* Hover effect */
+form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(255, 20, 147, 0.4);
+}
+
+/* Click effect */
+form button:active {
+    transform: translateY(0);
+    box-shadow: 0 6px 15px rgba(255, 20, 147, 0.25);
+}
+
+/* Contact */
+.contact {
+    padding: 50px;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background: #ff69b4;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+}
