@@ -1,8 +1,8 @@
-# 🍰 Precious Bakery Website
+#  Precious Bakery Website
 
 A fully responsive bakery website built with pure HTML, CSS and JavaScript.
 
-## ✨ Features
+## Features
 - 🧭 Sticky navigation bar with smooth scroll
 - 🎂 Product menu with cakes & cookies
 - 🎁 Gift shop section with image cards
