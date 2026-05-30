@@ -18,11 +18,11 @@ A fully responsive bakery website built with pure HTML, CSS and JavaScript.
 
 ## 📁 Project Structure
 
-📦 My-Bakery-Website
-├── index.html
-├── style.css
-├── script.js
-└── imagess/
+    📦 My-Bakery-Website
+    ├── index.html
+    ├── style.css
+    ├── script.js
+    └── imagess/
 
 ## 🚀 How to Run
 1. Clone the repo
